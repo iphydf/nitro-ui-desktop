@@ -1,0 +1,9 @@
+{
+  "name": "nitro-ui-linux-example",
+  "displayName": "NitroUI Linux Example",
+  "appId": "org.example.nitrouilinux",
+  "version": "1.0.0",
+  "nodeAddons": [
+    "js-toxcore-c/build/Release/toxcore.node"
+  ]
+}

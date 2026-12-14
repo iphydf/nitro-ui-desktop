@@ -3,7 +3,7 @@ import { RolldownMagicString, type Plugin } from 'rolldown'
 import type { ESTree } from 'rolldown/utils'
 
 /** The desktop platforms a CLI bundles for. Each bundles as `'ios'` and has its own `nitro-ui-<platform>` package. */
-export type DesktopPlatform = 'macos' | 'windows'
+export type DesktopPlatform = 'macos' | 'windows' | 'linux'
 
 /**
  * Framework modules in which `Platform` reads as `'ios'` in a desktop bundle, because they turn on behaviour for iOS
